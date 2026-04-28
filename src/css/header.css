@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    padding: 4rem;
+    background-color: black;
+    
+}
+.menu {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    
+}
+.menu ul {
+list-style: none;
+display: flex;
+gap: 2rem;
+
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+}
+
+.hamburguer {
+  display: none;
+  font-size: 1rem;
+}
+
+
+/* Phone*/
+@media (max-width: 768px) {
+  .menu ul {
+    display: none;
+  }
+
+  .menu.activo ul {
+    display: flex;
+    flex-direction: column;
+  }
+  .hamburguer {
+    display: block;
+  }
+}

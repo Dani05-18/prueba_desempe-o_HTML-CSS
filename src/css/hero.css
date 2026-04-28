@@ -1,0 +1,24 @@
+.hero {
+    
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+ 
+.hero img {
+    width: 100%;
+    height: auto;
+}
+
+button {
+    
+    border: none;
+    padding: 0.5rem;
+    background-color: darkred;
+    color: aliceblue;
+    margin-top: 1rem;
+}
+ 

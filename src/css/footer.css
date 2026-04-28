@@ -1,0 +1,12 @@
+footer {
+    background-color: gray;
+    text-align: center;
+    padding: 2rem;
+    gap: 2rem;
+}
+.social-media a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem;
+    
+}

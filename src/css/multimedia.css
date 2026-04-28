@@ -1,0 +1,23 @@
+.multimedia {
+    background-color: black;
+}
+.multimedia h2 {
+    text-align: center;
+    font-size: 4rem;
+}
+.multimedia-img {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    justify-self: center;
+    justify-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    
+
+}
+img {
+    width: 40rem;
+    max-width: 100%;
+    object-fit: cover;
+}
+

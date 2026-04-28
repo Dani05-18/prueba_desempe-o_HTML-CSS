@@ -1,0 +1,12 @@
+.about {
+    padding:1rem;
+    background-color: black;
+    text-align: center;
+
+}
+.about-img {
+    width: 100%;
+    height: auto;
+    padding: 2rem;
+}
+
